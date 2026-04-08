@@ -17,6 +17,17 @@
 
 <p id="result"></p>
 
+<h2>Percentage Calculator</h2>
+
+<input type="number" id="total" placeholder="Total marks">
+<input type="number" id="obtained" placeholder="Obtained marks">
+
+<br><br>
+
+<button onclick="calculatePercentage()">Calculate Percentage</button>
+
+<p id="percentageResult"></p>
+
 <script>
 function calculateGPA() {
   let m1 = Number(document.getElementById("mark1").value);
@@ -24,8 +35,16 @@ function calculateGPA() {
   let m3 = Number(document.getElementById("mark3").value);
 
   let avg = (m1 + m2 + m3) / 3;
-
   document.getElementById("result").innerText = "Your GPA: " + avg.toFixed(2);
+}
+
+function calculatePercentage() {
+  let total = Number(document.getElementById("total").value);
+  let obtained = Number(document.getElementById("obtained").value);
+
+  let percent = (obtained / total) * 100;
+  document.getElementById("percentageResult").innerText =
+    "Percentage: " + percent.toFixed(2) + "%";
 }
 </script>
 
