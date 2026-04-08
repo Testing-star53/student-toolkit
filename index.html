@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Toolkit</title>
+</head>
+<body>
+
+<h2>GPA Calculator</h2>
+
+<input type="number" id="mark1" placeholder="Subject 1 mark">
+<input type="number" id="mark2" placeholder="Subject 2 mark">
+<input type="number" id="mark3" placeholder="Subject 3 mark">
+
+<br><br>
+
+<button onclick="calculateGPA()">Calculate GPA</button>
+
+<p id="result"></p>
+
+<script>
+function calculateGPA() {
+  let m1 = Number(document.getElementById("mark1").value);
+  let m2 = Number(document.getElementById("mark2").value);
+  let m3 = Number(document.getElementById("mark3").value);
+
+  let avg = (m1 + m2 + m3) / 3;
+
+  document.getElementById("result").innerText = "Your GPA: " + avg.toFixed(2);
+}
+</script>
+
+</body>
+</html>
